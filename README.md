@@ -1,15 +1,6 @@
-# 💫 About Me:
-### Hi, I'm Antur Deb Nath 👋
-💻 Software Developer | 🎓 CSE Student
+### 💫 About Me
 
-Passionate about building practical software solutions and exploring modern technologies.
-
-- 💡 Interested in Full-Stack Development & AI.
-- ⚛️ Working with JavaScript, React, PHP, Laravel & MySQL.
-- 🤖 Exploring Machine Learning and Deep Learning.
-- 🛠️ Enjoy building applications, REST APIs, and solving problems.
-- 🌱 Always learning and improving my development skills.
-- 🤝 Open to collaboration and new opportunities.
+Hi, I'm Antur Deb Nath, a Computer Science and Engineering student and aspiring Software Developer from Bangladesh. I have a strong interest in Full-Stack Development and Artificial Intelligence, with a focus on building practical, efficient, and scalable software solutions. My technical experience includes JavaScript, React, PHP, Laravel, and MySQL, with an emphasis on developing web applications, RESTful APIs, and database-driven systems. I am also expanding my knowledge of Machine Learning and Deep Learning to explore the potential of AI-driven technologies. I enjoy solving problems, learning new technologies, and continuously strengthening my development skills. I am always eager to collaborate, contribute to meaningful projects, and explore opportunities for professional growth.
 
 📍 Bangladesh
 
